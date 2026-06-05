@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tenet-sdk"
+version = "0.1.0"
+description = "Tenet — runtime authority for AI agents. Gate every tool call through cost caps, approval gates, and a tamper-evident audit log."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Tenet", email = "team@trytenet.com" }]
+keywords = ["ai", "agents", "governance", "langgraph", "langchain", "guardrails", "audit", "cost-cap", "human-in-the-loop"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Topic :: Security",
+]
+dependencies = []  # stdlib-only (urllib): zero runtime deps by design
+
+[project.urls]
+Homepage = "https://trytenet.com"
+Documentation = "https://trytenet.com/docs"
+Source = "https://github.com/trytenet/tenet-python"
+Changelog = "https://github.com/trytenet/tenet-python/releases"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tenet"]

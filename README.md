@@ -3,8 +3,7 @@
 Runtime authority for AI agents. Gate every tool call through a cost cap,
 approval gates on irreversible actions, and a tamper-evident audit log.
 
-**Python is the primary Tenet SDK** — the wedge persona builds on
-LangGraph / LangChain (both Python). Zero runtime dependencies (stdlib only).
+**Python is the primary Tenet SDK** Zero runtime dependencies (stdlib only).
 
 ## Install
 ```bash
